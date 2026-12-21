@@ -2493,6 +2493,11 @@
         "step": "voiceover",
         "error": "string indices must be integers, not 'str'",
         "time": "2026-12-17T16:19:55.205669+00:00"
+      },
+      {
+        "step": "voiceover",
+        "error": "string indices must be integers, not 'str'",
+        "time": "2026-12-21T19:43:01.314648+00:00"
       }
     ],
     "assets": {
@@ -2500,6 +2505,6 @@
       "script_path": "assets/longform_20261019_165115_7fdbb2/script.json"
     },
     "created_at": "2026-10-19T16:51:15.816023+00:00",
-    "last_updated": "2026-12-17T16:19:55.205685+00:00"
+    "last_updated": "2026-12-21T19:43:01.314658+00:00"
   }
 }
